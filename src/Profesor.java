@@ -21,6 +21,50 @@ public class Profesor {
 
     @objid ("81f688ab-db6f-4ae0-b3b1-bac6a6d73374")
     public Profesor(final String nombre, final String especialidad) {
+        this.nombre = nombre;
+        this.especialidad = especialidad;
     }
 
+
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getEspecialidad() {
+        return especialidad;
+    }
+
+    public void setEspecialidad(String especialidad) {
+        this.especialidad = especialidad;
+    }
+
+    public List<Modulo> getListaModulos() {
+        return listaModulos;
+    }
+
+    public void setListaModulos(List<Modulo> listaModulos) {
+        this.listaModulos = listaModulos;
+    }
+
+    public Departamento getDepartamento() {
+        return departamento;
+    }
+
+    public void setDepartamento(Departamento departamento) {
+        this.departamento = departamento;
+    }
+
+    public Departamento getEsJefe() {
+        return esJefe;
+    }
+
+    public void setEsJefe(Departamento esJefe) {
+        this.esJefe = esJefe;
+    }
+    
 }

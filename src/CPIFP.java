@@ -26,7 +26,7 @@ public class CPIFP {
 
     @objid ("3d8ca8ba-b15e-4280-86d0-24d635eb0ed5")
     public void eliminarEstudiante(final Estudiante estudiante) {
-        listaEstudiantes.add(estudiante);
+        listaEstudiantes.remove(estudiante);
     }
 
     @objid ("ca4b4374-5c0d-4dc1-b690-38777b4d12d7")
@@ -36,7 +36,7 @@ public class CPIFP {
 
     @objid ("ae36d9fd-08ee-481a-af59-a3ef3a1e10a3")
     public void eliminarDepartamento(final Departamento departamento) {
-        listaDepartamentos.add(departamento);
+        listaDepartamentos.remove(departamento);
     }
 
     @objid ("564210aa-6927-4a99-b64e-7011e640e098")
@@ -44,7 +44,7 @@ public class CPIFP {
         Estudiante miEstudiante = null;
 
         for (int i = 0; i < listaEstudiantes.size(); i++) {
-            
+
             int ident=listaEstudiantes.get(i).getIdenfiticador();
             if ( ident == identificador ) {
                 miEstudiante = listaEstudiantes.get(i);
@@ -55,20 +55,26 @@ public class CPIFP {
 
     @objid ("cbe59da2-f98a-47ab-8a64-5125f23dba57")
     public Departamento getDepartamento(final String nombre) {
-        // TODO Auto-generated return
-        return null;
+        Departamento miDepartamento = null;
+
+        for (int i = 0; i < listaDepartamentos.size(); i++) {
+
+            String nombreTemporal = listaDepartamentos.get(i).getNombre();
+            if ( nombreTemporal.equals(nombre) ) {
+                miDepartamento = listaDepartamentos.get(i);
+            }
+        }
+        return miDepartamento;
     }
 
     @objid ("b2fc41ec-e113-4f07-88ff-6b0aaf86cb09")
     public List<Estudiante> getListaEstudiantes() {
-        // TODO Auto-generated return
-        return null;
+        return listaEstudiantes;
     }
 
     @objid ("c030e937-63d3-4b19-9b2e-b5167c9d727c")
     public List<Departamento> getListaDepartamentos() {
-        // TODO Auto-generated return
-        return null;
+        return listaDepartamentos;
     }
 
     @objid ("e7904e13-e31c-4bfc-8ef2-208452d5b462")

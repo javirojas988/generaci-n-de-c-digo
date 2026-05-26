@@ -21,6 +21,7 @@ public class Modulo {
         this.nombre = nombre ;
     }
 
+    
     public String getNombre() {
         return nombre;
     }

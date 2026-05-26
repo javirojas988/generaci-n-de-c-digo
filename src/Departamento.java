@@ -21,26 +21,73 @@ public class Departamento {
 
     @objid ("1a58e460-577a-4230-8668-567a7008b702")
     public void añadirProfesor(final Profesor profesor) {
+        listaProfesor.add(profesor);
     }
 
     @objid ("ed425c3f-cece-4db5-a63d-f4503836ce2c")
     public void quitarProfesor(final Profesor profesor) {
+        listaProfesor.remove(profesor);
     }
 
     @objid ("f53ee491-bac8-4512-9f20-51d9afa0da33")
     public Profesor getProfesor(final String nombre) {
-        // TODO Auto-generated return
+        Profesor miProfesor = null;
+        for (int i = 0; i < listaProfesor.size(); i++) {
+
+            String nombreTemporal = listaProfesor.get(i).getNombre();
+            if ( nombreTemporal.equals(nombre) ) {
+                miProfesor = listaProfesor.get(i);
+            }
+        }
         return null;
     }
 
     @objid ("31e899f5-f434-4be9-b3fb-1cef7c840ea0")
     public List<Profesor> getListaProfesor() {
-        // TODO Auto-generated return
-        return null;
+        return listaProfesor;
     }
 
     @objid ("8a1255f5-0572-4be5-8945-00eec5ff0925")
     public Departamento(final String nombre) {
+        this.nombre=nombre;
+    }
+
+
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public List<Modulo> getListaModulos() {
+        return listaModulos;
+    }
+
+    public void setListaModulos(List<Modulo> listaModulos) {
+        this.listaModulos = listaModulos;
+    }
+
+    public void setListaProfesor(List<Profesor> listaProfesor) {
+        this.listaProfesor = listaProfesor;
+    }
+
+    public CPIFP getcPIFP() {
+        return cPIFP;
+    }
+
+    public void setcPIFP(CPIFP cPIFP) {
+        this.cPIFP = cPIFP;
+    }
+
+    public Profesor getProfesorJefe() {
+        return profesorJefe;
+    }
+
+    public void setProfesorJefe(Profesor profesorJefe) {
+        this.profesorJefe = profesorJefe;
     }
 
 }

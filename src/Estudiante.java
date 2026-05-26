@@ -18,6 +18,8 @@ public class Estudiante {
 
     @objid ("a79aa18b-f04e-40bc-8e2b-7df911937cbc")
     public Estudiante(final String nombre, final String identificador) {
+        this.nombre = nombre;
+        this.idenfiticador = idenfiticador;
     }
 
     public String getNombre() {
