@@ -11,13 +11,45 @@ public class Estudiante {
     private int idenfiticador;
 
     @objid ("b5931290-3bb8-4b6e-8ba2-c03c2926ca78")
-    public List<Modulo> listaModulos = new ArrayList<Modulo> ();
+    private List<Modulo> listaModulos = new ArrayList<Modulo> ();
 
     @objid ("4e5aa281-2052-467c-ae5d-0e26440c6b28")
-    public CPIFP cpifp;
+    private CPIFP cpifp;
 
     @objid ("a79aa18b-f04e-40bc-8e2b-7df911937cbc")
     public Estudiante(final String nombre, final String identificador) {
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public int getIdenfiticador() {
+        return idenfiticador;
+    }
+
+    public void setIdenfiticador(int idenfiticador) {
+        this.idenfiticador = idenfiticador;
+    }
+
+    public List<Modulo> getListaModulos() {
+        return listaModulos;
+    }
+
+    public void setListaModulos(List<Modulo> listaModulos) {
+        this.listaModulos = listaModulos;
+    }
+
+    public CPIFP getCpifp() {
+        return cpifp;
+    }
+
+    public void setCpifp(CPIFP cpifp) {
+        this.cpifp = cpifp;
     }
 
 }

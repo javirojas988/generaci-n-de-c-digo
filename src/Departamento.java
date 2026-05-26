@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.List;
 import com.modeliosoft.modelio.javadesigner.annotations.objid;
 
@@ -6,8 +7,17 @@ public class Departamento {
     @objid ("f5a7a3df-360d-4e01-b895-fc04afd4faf7")
     private String nombre;
 
+    @objid ("62d4fdf9-a774-42f8-a970-2bd3fa9479cc")
+    private List<Modulo> listaModulos = new ArrayList<Modulo> ();
+
+    @objid ("a11f737a-a961-4b5a-81b0-d72921b47dde")
+    private List<Profesor> listaProfesor = new ArrayList<Profesor> ();
+
     @objid ("5df36ca9-d992-453a-90bc-a0aa385275bc")
-    public CPIFP cPIFP;
+    private CPIFP cPIFP;
+
+    @objid ("82789068-138e-4c69-a1db-44cbb360522e")
+    private Profesor profesorJefe;
 
     @objid ("1a58e460-577a-4230-8668-567a7008b702")
     public void añadirProfesor(final Profesor profesor) {

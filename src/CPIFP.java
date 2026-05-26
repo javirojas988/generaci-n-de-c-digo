@@ -14,28 +14,43 @@ public class CPIFP {
     private String telefono;
 
     @objid ("cb7cabbc-eca5-41be-89c0-bab8b9836ab0")
-    public List<Estudiante> listaEstudiantes = new ArrayList<Estudiante> ();
+    private List<Estudiante> listaEstudiantes = new ArrayList<Estudiante> ();
+
+    @objid ("5c4548a8-1fbc-44a5-8e9a-4621c380b8d2")
+    private List<Departamento> listaDepartamentos = new ArrayList<Departamento> ();
 
     @objid ("51b26a81-d708-4117-a71b-559adb4e2be1")
     public void anadirEstudiante(final Estudiante estudiante) {
+        listaEstudiantes.add(estudiante);
     }
 
     @objid ("3d8ca8ba-b15e-4280-86d0-24d635eb0ed5")
     public void eliminarEstudiante(final Estudiante estudiante) {
+        listaEstudiantes.add(estudiante);
     }
 
     @objid ("ca4b4374-5c0d-4dc1-b690-38777b4d12d7")
     public void anadirDepartamento(final Departamento departamento) {
+        listaDepartamentos.add(departamento);
     }
 
     @objid ("ae36d9fd-08ee-481a-af59-a3ef3a1e10a3")
     public void eliminarDepartamento(final Departamento departamento) {
+        listaDepartamentos.add(departamento);
     }
 
     @objid ("564210aa-6927-4a99-b64e-7011e640e098")
-    public Estudiante getEstudiante(final int identificador) {
-        // TODO Auto-generated return
-        return null;
+    public Estudiante getEstudiante(int identificador) {
+        Estudiante miEstudiante = null;
+
+        for (int i = 0; i < listaEstudiantes.size(); i++) {
+            
+            int ident=listaEstudiantes.get(i).getIdenfiticador();
+            if ( ident == identificador ) {
+                miEstudiante = listaEstudiantes.get(i);
+            }
+        }
+        return miEstudiante ;
     }
 
     @objid ("cbe59da2-f98a-47ab-8a64-5125f23dba57")
@@ -59,6 +74,30 @@ public class CPIFP {
     @objid ("e7904e13-e31c-4bfc-8ef2-208452d5b462")
     public CPIFP(final String nombre, final String direccion, final String telefono) {
         this.nombre=nombre;
+        this.direccion = direccion;
+        this.telefono=telefono;
     }
+
+    public String getNombre() {
+        return nombre;
+    }
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getDireccion() {
+        return direccion;
+    }
+    public void setDireccion(String direccion) {
+        this.direccion = direccion;
+    }
+
+    public String getTelefono() {
+        return telefono;
+    }
+    public void setTelefono(String telefono) {
+        this.telefono = telefono;
+    }
+    
 
 }

@@ -1,5 +1,6 @@
 public class App {
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+        CPIFP cpifp = new CPIFP("Alan Turing", "Severo Ochoa", "666000111");
+        
     }
 }

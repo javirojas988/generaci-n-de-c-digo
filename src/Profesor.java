@@ -11,13 +11,13 @@ public class Profesor {
     private String especialidad;
 
     @objid ("9a66e69b-631a-47fb-a7ec-d1e2a7885e3b")
-    public List<Modulo>  = new ArrayList<Modulo> ();
+    private List<Modulo> listaModulos = new ArrayList<Modulo> ();
 
     @objid ("ec97900f-dfc2-4a9a-85f1-a9835302ca9c")
-    public List<Departamento>  = new ArrayList<Departamento> ();
+    private Departamento departamento;
 
     @objid ("8fa54009-ac50-429e-a5b1-4bfe30aa18a8")
-    public Departamento ;
+    private Departamento esJefe;
 
     @objid ("81f688ab-db6f-4ae0-b3b1-bac6a6d73374")
     public Profesor(final String nombre, final String especialidad) {
